@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andreoid87.github.io/messinbus/sitemap.xml

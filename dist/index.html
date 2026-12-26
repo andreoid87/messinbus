@@ -1,0 +1,48 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1156d9"><title>MessinBus – Orari e fermate degli autobus a Messina</title>
+<meta name="description" content="Consulta gli orari delle linee ATM Messina, cerca le fermate vicine e segui gli arrivi in tempo reale. A bordo, scopri dove scendere e quanto manca.">
+<meta name="author" content="Andrea Accordino">
+<link rel="canonical" href="https://andreoid87.github.io/messinbus/">
+<meta property="og:url" content="https://andreoid87.github.io/messinbus/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="MessinBus">
+<meta property="og:image:alt" content="Il Duomo e la Madonnina di Messina nel parabrezza di MessinBus">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://andreoid87.github.io/messinbus/", "name": "MessinBus", "inLanguage": "it-IT", "description": "Consulta gli orari delle linee ATM Messina, cerca le fermate vicine e segui gli arrivi in tempo reale. A bordo, scopri dove scendere e quanto manca.", "author": {"@type": "Person", "name": "Andrea Accordino", "url": "https://github.com/andreoid87"}}</script>
+<meta name="apple-mobile-web-app-title" content="MessinBus"><meta property="og:title" content="MessinBus"><meta property="og:description" content="Orari, fermate e bus in tempo reale a Messina"><meta property="og:image" content="https://andreoid87.github.io/messinbus/messinbus-share.png"><link rel="icon" sizes="32x32" type="image/png" href="bus-32.png"><link rel="icon" sizes="64x64" type="image/png" href="bus-64.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="ride.css"></head><body>
+<header><a href="#" class="brand"><img src="messinbus.png" width="184" height="46" alt="MessinBus"></a><button id="refresh" aria-label="Aggiorna arrivi"><span id="status" role="status">Connessione…</span><svg viewBox="0 0 24 24"><path d="M20 5v6h-6M4 19v-6h6M5 8a8 8 0 0 1 15 3M4 13a8 8 0 0 0 15 3"/></svg></button></header>
+<div id="find"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input id="query" type="search" placeholder="Cerca fermata o linea" aria-label="Cerca fermata o linea" autocomplete="off"></div>
+<nav aria-label="Consultazione"></nav><a id="aboard" href="#bus"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="16" rx="4"/><path d="M4 12h16M8 15h1m6 0h1M7 19v2m10-2v2M10 6h4"/></svg>Sono sul bus</a><main><h1>Orari degli autobus a Messina</h1><p>Caricamento orari ATM…</p><noscript>Attiva JavaScript per consultare le fermate e gli arrivi in tempo reale.</noscript></main>
+<footer>
+<div class="about">MessinBus · Autobus a Messina</div>
+<div>Orari di <a href="https://www.atmmessinaspa.it/GTFS/GTFS_ATM_SPA.zip">Azienda Trasporti Messina S.p.A.</a> · Dati in tempo reale di <a href="https://busone.app/">BusOne</a></div>
+<div id="valid"></div>
+<details id="credits"><summary>Informazioni e crediti</summary>
+<p>MessinBus è un progetto gratuito e senza scopo di lucro, indipendente da ATM Messina. Ideato e sviluppato da <strong>Andrea Accordino</strong>.</p>
+<div class="contact"><a href="mailto:prof.accordino@gmail.com">prof.accordino@gmail.com</a> · <a href="https://github.com/andreoid87/messinbus">GitHub · andreoid87</a></div>
+<h2>Come leggere gli orari</h2>
+<p>Cerca una linea o una fermata per vedere i prossimi passaggi. Gli arrivi in tempo reale sono stime e possono cambiare. Dove mancano aggiornamenti recenti trovi gli orari programmati, espressi nell’ora locale di Messina.</p>
+<p>Con «Sono sul bus» puoi scegliere la corsa e la fermata di destinazione. Per ricevere l’avviso di discesa, tieni la pagina aperta e lo schermo acceso.</p>
+<div id="offline"></div>
+<h2>Fonti e strumenti</h2>
+<p><a href="https://proxy.busone.app/messina/">Copertura e condizioni di BusOne</a> · Mappa © <a href="https://www.openstreetmap.org/copyright">collaboratori di OpenStreetMap</a> · Percorsi a piedi con <a href="https://routing.openstreetmap.de/">OSRM</a> · <a href="leaflet-LICENSE.txt">Licenza Leaflet</a>.</p>
+<p>© 2026 Andrea Accordino</p>
+</details>
+<details id="privacy"><summary>Privacy e contatti</summary>
+<p>Il titolare del trattamento per MessinBus è Andrea Accordino. Per domande o richieste sui tuoi dati puoi contattarlo qui.</p>
+<div class="contact"><a href="mailto:prof.accordino@gmail.com">prof.accordino@gmail.com</a> · <a href="https://github.com/andreoid87/messinbus">GitHub · andreoid87</a></div>
+<h2>Posizione del telefono</h2>
+<p>Con il tuo consenso, «Vicine» usa la posizione per ordinare le fermate. «Sono sul bus» può usare anche velocità e direzione per suggerire il mezzo. Il confronto avviene sul dispositivo. MessinBus non invia le coordinate GPS del telefono al proprio server. La lettura continua termina quando scegli il bus o esci dalla selezione.</p>
+<p>Puoi rifiutare o revocare il permesso nelle impostazioni del browser e scegliere manualmente linea e fermata. Chiudendo la pagina elimini i dati GPS tenuti in memoria dall’app.</p>
+<h2>Dati salvati sul dispositivo</h2>
+<p>Il browser conserva i preferiti, l’ultima fermata, gli orari e i file necessari per funzionare offline fino alla loro sostituzione o cancellazione. Puoi rimuoverli cancellando i dati del sito. MessinBus non aggiunge cookie pubblicitari né strumenti di analisi del traffico.</p>
+<h2>Connessioni a servizi esterni</h2>
+<p>Per fornire il servizio e mantenerlo sicuro, il sito si basa sul legittimo interesse al funzionamento dell’app. L’hosting di <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> e <a href="https://proxy.busone.app/messina/">BusOne</a> ricevono i dati tecnici delle richieste, tra cui indirizzo IP, orario e informazioni sul browser.</p>
+<p>Se apri la mappa, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a> riceve le richieste per l’area visualizzata. Se scegli «Calcola la fermata migliore», il browser invia a <a href="https://routing.openstreetmap.de/">routing.openstreetmap.de</a> le coordinate del punto selezionato e delle fermate candidate. Se apri «Indicazioni a piedi», <a href="https://policies.google.com/privacy?hl=it">Google Maps</a> riceve fermata e destinazione. Puoi evitare questi passaggi scegliendo una fermata dall’elenco.</p>
+<p>I servizi esterni possono trattare dati anche fuori dallo Spazio economico europeo. Consulta le rispettive informative per le condizioni di conservazione e le garanzie applicabili.</p>
+<h2>Se scrivi via email</h2><p>Il titolare usa il tuo indirizzo e il contenuto del messaggio per rispondere alla richiesta tramite Gmail e conserva la corrispondenza per il tempo necessario a gestirla, salvo obblighi di legge.</p>
+<h2>I tuoi diritti</h2>
+<p>Puoi chiedere accesso, rettifica, cancellazione, limitazione e, quando applicabile, portabilità dei dati. Puoi opporti al trattamento basato sul legittimo interesse, revocare il consenso per il futuro e presentare reclamo al <a href="https://www.garanteprivacy.it/">Garante per la protezione dei dati personali</a>.</p>
+<p>Aggiornata il 26 dicembre 2026</p>
+</details></footer>
+<script type="module" src="app.js"></script></body></html>
