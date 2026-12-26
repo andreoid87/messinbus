@@ -1,6 +1,6 @@
 import {parse} from './gtfs.js'
 const root='https://proxy.busone.app/messina/'
-const headers={'X-BusOne-Use':'personal','X-BusOne-Client':'MessinBus/1.0; https://andreoid87.github.io/messinbus/; prof.accordino@gmail.com'}
+const headers={'X-BusOne-Use':'personal','X-BusOne-Client':'MessinBus/1.0; https://andreoid87.github.io/messinbus/'}
 async function get(path){
  const r=await fetch(root+path,{headers,signal:AbortSignal.timeout(path==='gtfs.zip'?35000:10000),credentials:'omit'})
  if(!r.ok)throw Error(r.status)
